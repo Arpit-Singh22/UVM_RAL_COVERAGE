@@ -1,0 +1,8 @@
+visualizer.log
+*.swp
+questa_uvm.bat
+work/*
+UVM_RAL_TB.cr.mti
+UVM_RAL_TB.mpf
+vsim.wlf
+vsim_stacktrace.vstf
